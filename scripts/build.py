@@ -42,7 +42,7 @@ for name in ('specs','flags','compare'):
     ImageDraw.Draw(framed).rounded_rectangle((218,40,380,68),radius=14,fill='#07060c')
     framed.save(WEB/f'phone-{name}.webp',quality=85,method=6)
 icon=Image.open(ASSETS/'icon.png').convert('RGBA')
-icon.resize((64,64)).save(ASSETS/'favicon.png')
+icon.resize((192,192)).save(ASSETS/'favicon.png')
 icon.resize((180,180)).save(ASSETS/'apple-touch-icon.png')
 
 def font(size,bold=False):
