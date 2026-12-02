@@ -47,6 +47,10 @@ MODELS = [
     ('jeep-grand-cherokee', 'Jeep', 'Grand Cherokee', 'JEEP', 'GRAND CHEROKEE'),
     ('jeep-wrangler', 'Jeep', 'Wrangler', 'JEEP', 'WRANGLER'),
     ('volkswagen-jetta', 'Volkswagen', 'Jetta', 'VOLKSWAGEN', 'JETTA'),
+    ('chevrolet-camaro', 'Chevrolet', 'Camaro', 'CHEVROLET', 'CAMARO'),
+    ('dodge-charger', 'Dodge', 'Charger', 'DODGE', 'CHARGER'),
+    ('cadillac-escalade', 'Cadillac', 'Escalade', 'CADILLAC', 'ESCALADE'),
+    ('lexus-rx-350', 'Lexus', 'RX 350', 'LEXUS', ('RX350', 'RX 350')),
 ]
 
 
@@ -67,14 +71,19 @@ def get(url, tries=4):
 
 
 def one_year(make, model, year):
-    q = urllib.parse.urlencode({'make': make, 'model': model, 'modelYear': year})
-    rec = get('https://api.nhtsa.gov/recalls/recallsByVehicle?' + q)
-    com = get('https://api.nhtsa.gov/complaints/complaintsByVehicle?' + q)
+    # a tuple means NHTSA files the same car under several spellings: merge and de-duplicate
+    rec, com = {}, {}
+    for name in (model if isinstance(model, tuple) else (model,)):
+        q = urllib.parse.urlencode({'make': make, 'model': name, 'modelYear': year})
+        for r in get('https://api.nhtsa.gov/recalls/recallsByVehicle?' + q).get('results', []):
+            rec[r['NHTSACampaignNumber']] = r
+        for c in get('https://api.nhtsa.gov/complaints/complaintsByVehicle?' + q).get('results', []):
+            com[c['odiNumber']] = c
     recalls = [{
         'id': r['NHTSACampaignNumber'], 'date': r['ReportReceivedDate'], 'component': r['Component'],
         'summary': r['Summary'], 'consequence': r['Consequence'], 'remedy': r['Remedy'],
-    } for r in rec.get('results', [])]
-    complaints = com.get('results', [])
+    } for r in rec.values()]
+    complaints = list(com.values())
     comp_counts = {}
     for c in complaints:
         for part in {p.strip() for p in (c.get('components') or '').split(',') if p.strip()}:

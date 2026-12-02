@@ -19,7 +19,7 @@ ROOT = rp.ROOT
 SITE = rp.SITE
 PLAY = rp.PLAY
 HUB = 'recalls-by-model.html'
-TODAY = '2026-12-01'
+TODAY = '2026-12-02'
 esc = html.escape
 NHTSA_VIN = 'https://www.nhtsa.gov/recalls'
 

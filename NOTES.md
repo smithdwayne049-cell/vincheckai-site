@@ -196,3 +196,6 @@ Tool: built-in `image_gen.imagegen`, opaque backgrounds, one generation per asse
 - Site screens: `python scripts/halo-screens.py` (real captures from C:/dev/projects/vin_ai_redesign/cap2/<lang>; compare is the Halo mock: `ONLY=compare node scripts/render-phone-screens.mjs` first).
 - Pricing = token packs 1/2/5 cars ($4.99/$8.99/$10.99); `scripts/halo_pricing.py` runs last in build.py.
 - Purple originals kept in qa/purple_backup (git-ignored).
+
+## Pages added after build.py (2026-12-02)
+- `build.py` does not run these. After any full rebuild run `python scripts/model_pages.py` and then `python scripts/brand_pages.py`, otherwise model and new brand pages drop out of the sitemap and footer.
