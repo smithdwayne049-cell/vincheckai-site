@@ -26,6 +26,8 @@
   "topics": [
     {
       "slug": "brake-pad-replacement-cost",
+      "updated": "2026-12-04",
+      "question": ["How much does it cost to get brake pads replaced?", "Getting brake pads replaced usually costs $150 to $450 per axle in the US, parts and labor included. Replacing the rotors at the same time raises it to roughly $300 to $800 per axle."],
       "skip": false,
       "title": "Brake Pad Replacement Cost 2026: Fair Price Guide",
       "description": "Brake pad replacement in the US usually costs $150 to $450 per axle. See what parts and labor cost and how to avoid paying too much.",
@@ -98,6 +100,8 @@
     },
     {
       "slug": "car-battery-replacement-cost",
+      "updated": "2026-12-04",
+      "question": ["How much does a new car battery cost?", "A new 12-volt car battery usually costs about $120 to $450 installed in the US. The battery alone is about $45 to $250, and an AGM battery for a newer car sits at the high end."],
       "skip": false,
       "title": "Car Battery Replacement Cost 2026: What You Should Pay",
       "description": "A new car battery in the US costs about $120 to $450 installed. See what a fair price looks like and how to save on a replacement.",
@@ -165,6 +169,8 @@
     },
     {
       "slug": "clutch-replacement-cost",
+      "updated": "2026-12-04",
+      "question": ["How much does it cost to change a clutch?", "Changing a clutch usually costs about $750 to $2,500 in the US, parts and labor included. Many everyday cars land between $1,200 and $1,800."],
       "skip": false,
       "title": "Clutch Replacement Cost 2026: Fair Price Guide for the US",
       "description": "Clutch replacement in the US usually costs $750 to $2,500. See the parts and labor split and what makes your quote higher or lower.",
@@ -227,6 +233,8 @@
     },
     {
       "slug": "shock-absorber-replacement-cost",
+      "updated": "2026-12-04",
+      "question": ["How much does it cost to replace shocks and struts?", "Replacing shocks or struts typically costs about $500 to $2,500 in the US, depending on the car and the number of wheels. Labor is about $100 to $300 per assembly."],
       "skip": false,
       "title": "Shock Absorber Replacement Cost 2026: What to Pay",
       "description": "Shock and strut replacement in the US usually costs $500 to $2,500. See parts and labor prices and how to avoid overpaying.",
@@ -304,6 +312,8 @@
     },
     {
       "slug": "water-pump-replacement-cost",
+      "updated": "2026-12-04",
+      "question": ["How much does it cost to replace a water pump?", "Replacing a water pump usually costs about $250 to $1,400 in the US, parts and labor included. A pump that is easy to reach costs less, and one buried under other parts costs more."],
       "skip": false,
       "title": "Water Pump Replacement Cost 2026: Fair Price Guide",
       "description": "Water pump replacement in the US usually costs about $250 to $1,400. See why prices vary so much and how to avoid overpaying.",
@@ -366,6 +376,8 @@
     },
     {
       "slug": "car-dent-repair-cost",
+      "updated": "2026-12-04",
+      "question": ["How much to fix a small dent in a car?", "Fixing a small dent in a car usually costs about $75 to $300 in the US with paintless dent repair. If the paint is cracked, or the dent is large or sharp, expect to pay more."],
       "skip": false,
       "title": "Car Dent Repair Cost 2026: Fair Price Guide for the US",
       "description": "Fixing a car dent in the US costs about $75 to $600, depending on the size. See paintless repair prices and how to avoid overpaying.",
@@ -438,6 +450,8 @@
     },
     {
       "slug": "car-scratch-repair-cost",
+      "updated": "2026-12-04",
+      "question": ["How much does it cost to repair a car scratch?", "Repairing a car scratch costs about $50 to $1,500 in the US. A light scratch that can be buffed out is about $50 to $150, while a deep one that needs repainting costs several hundred dollars or more."],
       "skip": false,
       "title": "Car Scratch Repair Cost 2026: What Is a Fair Price?",
       "description": "Car scratch repair in the US costs about $50 to $1,500, depending on depth. See what a fair price is and how to avoid overpaying.",
@@ -497,6 +511,8 @@
     },
     {
       "slug": "bumper-repair-cost",
+      "updated": "2026-12-04",
+      "question": ["How much does it cost to fix a bumper dent?", "Fixing a dent or crack in a bumper cover usually costs about $150 to $600 in the US, and refinishing often adds $250 to $600. A painted replacement runs about $800 to $2,500 for mainstream cars."],
       "skip": false,
       "title": "Bumper Repair Cost 2026: Repair vs Replace Prices",
       "description": "Bumper repair in the US costs about $150 to $2,500, depending on damage and sensors. See repair and replace prices and how to save.",
@@ -574,6 +590,8 @@
     },
     {
       "slug": "windshield-replacement-cost",
+      "updated": "2026-12-04",
+      "question": ["How much is it to replace a windshield?", "Replacing a windshield typically costs about $250 to $1,500 or more in the US. Cars with cameras and driver-assistance sensors need calibration, often $250 to $600 extra."],
       "skip": false,
       "title": "Windshield Replacement Cost 2026: Fair Price Guide",
       "description": "Windshield replacement in the US costs about $250 to $1,500. See what drives the price, including camera calibration, and how to save.",

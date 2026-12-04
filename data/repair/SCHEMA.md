@@ -97,3 +97,8 @@ The last row of `rows` is always the total. Keep the topic order and slugs exact
 13. honda-civic-clutch-replacement-cost
 14. hyundai-elantra-battery-replacement-cost (in ru the car is sold as Hyundai Elantra / Avante in ko: use the local name in text)
 15. volkswagen-golf-timing-belt-replacement-cost
+
+## Optional per topic
+
+- `question`: `[question, answer]`, a real long search from Search Console. Shown as an H2 near the top; answer it in the first two sentences with prices already on the page.
+- `updated`: `YYYY-MM-DD`, used as the page `dateModified` (also set `lastmod` in sitemap.xml).

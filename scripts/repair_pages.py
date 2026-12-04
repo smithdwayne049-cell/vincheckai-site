@@ -101,14 +101,17 @@ def topic_page(data, lang, t, head, header, footer):
     file = t['slug'] + '.html'
     alts = available(data, t['slug'])
     total = total_of(t)
-    faq = t['faq']
+    # A real long search from Search Console, shown as a heading near the top; drop its FAQ twin.
+    question = t.get('question')
+    faq = [f for f in t['faq'] if not question or f[0] != question[0]]
+    updated = t.get('updated', '2026-11-24')
     schemas = [
         {'@context': 'https://schema.org', '@type': 'Article', 'headline': t['h1'], 'description': t['description'],
-         'inLanguage': lang, 'dateModified': '2026-11-24', 'mainEntityOfPage': url(lang, file),
+         'inLanguage': lang, 'dateModified': updated, 'mainEntityOfPage': url(lang, file),
          'author': {'@type': 'Organization', 'name': 'Vin AI', 'url': SITE},
          'publisher': {'@type': 'Organization', 'name': 'Vin AI', 'logo': {'@type': 'ImageObject', 'url': SITE + 'assets/icon.png'}}},
         {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
-            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]},
+            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in ([question] if question else []) + faq]},
         {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': ui['home'], 'item': url(lang, '')},
             {'@type': 'ListItem', 'position': 2, 'name': ui['hub_h1'], 'item': url(lang, HUB)},
@@ -126,7 +129,8 @@ def topic_page(data, lang, t, head, header, footer):
         f'<div class="repair-total"><span>{esc(total[0])}</span><strong>{money(d, total[1])} – {money(d, total[2])}</strong></div>'
         f'<table class="repair-table"><thead><tr><th scope="col">{esc(ui["table_item"])}</th><th scope="col">{esc(ui["table_low"])}</th><th scope="col">{esc(ui["table_high"])}</th></tr></thead><tbody>{rows}</tbody></table>'
         f'<p class="micro">{esc(ui["disclaimer"].replace("{country}", d["country"]))}</p>'
-        f'<section class="pricing-explainer"><h2>{esc(ui["factors_title"])}</h2><ul>{"".join("<li>" + esc(x) + "</li>" for x in t["factors"])}</ul></section>'
+        + (f'<section class="pricing-explainer"><h2>{esc(question[0])}</h2><p>{esc(question[1])}</p></section>' if question else '')
+        + f'<section class="pricing-explainer"><h2>{esc(ui["factors_title"])}</h2><ul>{"".join("<li>" + esc(x) + "</li>" for x in t["factors"])}</ul></section>'
         f'<section class="pricing-explainer"><h2>{esc(ui["tips_title"])}</h2><ul>{"".join("<li>" + esc(x) + "</li>" for x in t["tips"])}</ul></section>'
         f'<section class="repair-cta"><h2>{esc(ui["cta_title"])}</h2><p>{esc(ui["cta_text"])}</p><a class="play" href="{PLAY}&amp;hl={lang}">{esc(ui["cta_button"])} <span aria-hidden="true">↗</span></a></section>'
         f'<section class="pricing-explainer"><h2>{esc(ui["faq_title"])}</h2>{"".join("<details><summary>" + esc(q) + "</summary><p>" + esc(a) + "</p></details>" for q, a in faq)}</section>'
