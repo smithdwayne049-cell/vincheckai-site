@@ -376,32 +376,45 @@
     },
     {
       "slug": "car-dent-repair-cost",
-      "updated": "2026-12-04",
-      "question": ["How much to fix a small dent in a car?", "Fixing a small dent in a car usually costs about $75 to $300 in the US with paintless dent repair. If the paint is cracked, or the dent is large or sharp, expect to pay more."],
+      "updated": "2026-12-06",
+      "question": [
+        "How much to fix a small dent in a car?",
+        "Fixing a small dent in a car usually costs about $50 to $250 in the US with paintless dent repair, which pushes the dent out from behind the panel and keeps the factory paint. A quarter-size ding is about $50 to $125 and a golf-ball dent about $125 to $250. If the paint is cracked, or the dent is large or sharp, expect to pay more."
+      ],
       "skip": false,
-      "title": "Car Dent Repair Cost 2026: Fair Price Guide for the US",
-      "description": "Fixing a car dent in the US costs about $75 to $600, depending on the size. See paintless repair prices and how to avoid overpaying.",
+      "title": "Car Dent Repair Cost 2026: Price by Dent Size",
+      "description": "How much to fix a dent in a car? About $50 to $600 in the US by dent size, paintless vs bodywork, and how not to overpay.",
       "h1": "Car dent repair cost",
-      "answer": "Fixing a single car dent in the United States usually costs about $75 to $600. Small door dings repaired with paintless dent repair run about $75 to $300, while larger or more complex dents cost about $250 to $600. Dents that need body filler and paint, or hail damage across a whole car, cost much more.",
+      "answer": "Fixing a single car dent in the United States usually costs about $50 to $600, depending on size. With paintless dent repair, a quarter-size ding costs about $50 to $125, a golf-ball dent about $125 to $250, and a baseball-size dent about $250 to $450. Larger dents, dents that need body filler and paint, or hail damage across a whole car, cost more.",
       "rows": [
         [
-          "Small door ding (paintless)",
-          75,
-          300
+          "Quarter-size or smaller",
+          50,
+          125
         ],
         [
-          "Larger or complex dent (paintless)",
+          "Golf-ball size",
+          125,
+          250
+        ],
+        [
+          "Baseball size",
           250,
+          450
+        ],
+        [
+          "Larger than a baseball",
+          450,
           600
         ],
         [
           "Total, typical single dent",
-          75,
+          50,
           600
         ]
       ],
       "factors": [
-        "Dent size, depth and sharpness.",
+        "Dent size and depth: a shallow dent the size of a plate can cost less than a deep, sharp dent the size of a quarter.",
         "Whether the paint is cracked, which rules out paintless repair.",
         "Panel material: aluminum costs more than steel.",
         "Dents near a panel edge or crease are harder.",
@@ -417,12 +430,24 @@
       ],
       "faq": [
         [
-          "How much does it cost to fix a dent in a car?",
-          "A single dent usually costs about $75 to $600 in the US. Small dings are at the low end, and bigger dents need more time and skill."
+          "How much does dent removal cost?",
+          "It depends on the size. A quarter-size ding is about $50 to $125, a golf-ball dent about $125 to $250, and a baseball-size dent about $250 to $450. Bigger dents start at about $450."
         ],
         [
-          "Is paintless dent repair cheaper?",
-          "Usually yes, if the paint is intact and the dent is in a reachable spot. It avoids body filler and repainting."
+          "How much does it cost to fix a dent in a car?",
+          "A single dent usually costs about $50 to $600 in the US. Small dings are at the low end, and bigger dents need more time and skill."
+        ],
+        [
+          "Is paintless dent repair cheaper than bodywork?",
+          "Usually yes, if the paint is intact and the dent is in a reachable spot. Paintless repair pushes the dent out from behind the panel, with no body filler or repainting. Traditional bodywork pulls, fills, sands and repaints the panel, so it costs more."
+        ],
+        [
+          "How long does dent repair take?",
+          "Paintless repair usually takes about 1 to 3 hours for a single dent. Traditional bodywork with paint takes about 2 to 5 days."
+        ],
+        [
+          "Does insurance cover dent repair?",
+          "Hail damage is usually covered by comprehensive coverage. A small door ding often costs less than your deductible, so check your policy before you file a claim."
         ],
         [
           "How much does hail damage repair cost?",
