@@ -22,7 +22,7 @@ Enter 17 letters and digits. I, O and Q are not allowed.
 Enter a VIN
 Free VIN Decoder | Vin AI
 Free VIN decoder
-Free basic VIN decode. Full AI report $4.99 for one VIN or compare two cars $8.99. One-time purchases in the Vin AI app. No subscription.
+Free basic VIN decode. Full AI report $4.99 for one VIN or compare two cars $8.99. One-time purchases in the Vin AI app. Reports need no subscription.
 Free basic specifications · Source: NHTSA (US data). Coverage varies.
 Free: basic VIN decode.
 Fuel economy
@@ -32,10 +32,10 @@ Get the full report in the Vin AI app
 How it works
 Market value
 Model year
-No subscription.
+Reports need no subscription.
 One VIN
 One-time payment.
-One-time payment. No subscription.
+One-time payment. Reports need no subscription.
 Plant country
 Pricing
 Report preview is locked. Data availability varies by vehicle and source.
@@ -82,10 +82,10 @@ COPY = {
 Как это работает
 Рыночная стоимость
 Модельный год
-Без подписки.
+Отчётам подписка не нужна.
 Один VIN
 Разовая оплата.
-Разовая оплата. Без подписки.
+Разовая оплата. Отчётам подписка не нужна.
 Страна сборки
 Цены
 Предпросмотр отчёта закрыт. Доступность данных зависит от автомобиля и источника.
@@ -130,10 +130,10 @@ Vollständigen Bericht in der Vin AI App erhalten
 So funktioniert es
 Marktwert
 Modelljahr
-Kein Abo.
+Berichte ohne Abo.
 Eine VIN
 Einmalzahlung.
-Einmalzahlung. Kein Abo.
+Einmalzahlung. Berichte ohne Abo.
 Produktionsland
 Preise
 Berichtsvorschau gesperrt. Datenverfügbarkeit hängt vom Fahrzeug und der Quelle ab.
@@ -178,10 +178,10 @@ Obtén el informe completo en la app Vin AI
 Cómo funciona
 Valor de mercado
 Año del modelo
-Sin suscripción.
+Los informes no requieren suscripción.
 Un VIN
 Pago único.
-Pago único. Sin suscripción.
+Pago único. Los informes no requieren suscripción.
 País de fabricación
 Precios
 Vista previa bloqueada. Los datos disponibles varían según el vehículo y la fuente.
@@ -226,10 +226,10 @@ Obtenez le rapport complet dans l’app Vin AI
 Comment ça marche
 Valeur du marché
 Année modèle
-Sans abonnement.
+Rapports sans abonnement.
 Un VIN
 Paiement unique.
-Paiement unique. Sans abonnement.
+Paiement unique. Rapports sans abonnement.
 Pays de fabrication
 Tarifs
 Aperçu du rapport verrouillé. Les données disponibles varient selon le véhicule et la source.
@@ -274,10 +274,10 @@ Ottieni il rapporto completo nell’app Vin AI
 Come funziona
 Valore di mercato
 Anno modello
-Nessun abbonamento.
+Report senza abbonamento.
 Un VIN
 Pagamento unico.
-Pagamento unico. Nessun abbonamento.
+Pagamento unico. Report senza abbonamento.
 Paese di produzione
 Prezzi
 Anteprima del rapporto bloccata. I dati disponibili variano in base al veicolo e alla fonte.
@@ -322,10 +322,10 @@ Obtenha o relatório completo no app Vin AI
 Como funciona
 Valor de mercado
 Ano-modelo
-Sem assinatura.
+Relatórios sem assinatura.
 Um VIN
 Pagamento único.
-Pagamento único. Sem assinatura.
+Pagamento único. Relatórios sem assinatura.
 País de fabricação
 Preços
 Prévia do relatório bloqueada. Os dados disponíveis variam conforme o veículo e a fonte.
@@ -370,10 +370,10 @@ Tam raporu Vin AI uygulamasında al
 Nasıl çalışır
 Piyasa değeri
 Model yılı
-Abonelik yok.
+Raporlar için abonelik gerekmez.
 Bir VIN
 Tek seferlik ödeme.
-Tek seferlik ödeme. Abonelik yok.
+Tek seferlik ödeme. Raporlar için abonelik gerekmez.
 Üretim ülkesi
 Fiyatlar
 Rapor önizlemesi kilitli. Veri kullanılabilirliği araca ve kaynağa göre değişir.
@@ -408,7 +408,7 @@ VIN 해독 중…
 VIN 입력
 무료 VIN 해독기 | Vin AI
 무료 VIN 해독기
-기본 VIN 해독은 무료입니다. VIN 1개 전체 AI 보고서 $4.99, 두 차량 비교 $8.99. Vin AI 앱에서 일회성 구매, 구독 없음.
+기본 VIN 해독은 무료입니다. VIN 1개 전체 AI 보고서 $4.99, 두 차량 비교 $8.99. Vin AI 앱에서 일회성 구매, 보고서는 구독이 필요 없습니다.
 무료 기본 제원 · 출처: NHTSA (미국 데이터). 제공 범위는 다릅니다.
 무료: 기본 VIN 해독.
 연비
@@ -418,10 +418,10 @@ Vin AI 앱에서 전체 보고서 확인
 이용 방법
 시장 가치
 모델 연도
-구독 없음.
+보고서는 구독이 필요 없습니다.
 VIN 1개
 일회성 결제.
-일회성 결제. 구독 없음.
+일회성 결제. 보고서는 구독이 필요 없습니다.
 생산 국가
 가격
 보고서 미리보기가 잠겨 있습니다. 데이터 제공 여부는 차량과 출처에 따라 다릅니다.
@@ -456,7 +456,7 @@ AI判断 + 0–100评分
 输入VIN
 免费VIN解码器 | Vin AI
 免费VIN解码器
-基础VIN解码免费。单个VIN完整AI报告$4.99，两车对比$8.99。在Vin AI应用内一次性购买，无需订阅。
+基础VIN解码免费。单个VIN完整AI报告$4.99，两车对比$8.99。在Vin AI应用内一次性购买，看报告无需订阅。
 免费基本参数 · 来源：NHTSA（美国数据）。覆盖范围有所不同。
 免费：基础VIN解码。
 燃油经济性
@@ -466,10 +466,10 @@ AI判断 + 0–100评分
 使用方法
 市场价值
 车型年份
-无需订阅。
+看报告无需订阅。
 一个VIN
 一次性付款。
-一次性付款，无需订阅。
+一次性付款，看报告无需订阅。
 生产国家
 价格
 报告预览已锁定。数据可用性因车辆和来源而异。
