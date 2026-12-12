@@ -1,4 +1,4 @@
-// Microsoft Clarity (visit replays and click maps) without cookies, only on the live site.
+// Microsoft Clarity (visit replays and click maps), no first-party cookies, only on the live site.
 (() => {
   if (!/(^|\.)vincheckai\.com$/.test(location.hostname)) return;
   // The typed VIN and the decoded result must never reach the recording.
