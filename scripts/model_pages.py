@@ -36,9 +36,9 @@ def nice(n):
     return f'{n:,}'
 
 
-def load():
+def load(folder='models'):
     models = []
-    for path in sorted((ROOT / 'data' / 'models').glob('*.json')):
+    for path in sorted((ROOT / 'data' / folder).glob('*.json')):
         d = json.loads(path.read_text(encoding='utf-8'))
         years = [y for y in d['years'] if y['complaints'] or y['recalls']]
         if not years:
