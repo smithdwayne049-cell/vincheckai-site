@@ -183,3 +183,5 @@ a:focus-visible,summary:focus-visible,.vin-controls :focus-visible{outline:2px s
 
 /* wide tables scroll inside themselves: main clips overflow, which cut columns off on phones */
 @media (max-width:700px){.repair-table{display:block;overflow-x:auto}}
+
+.vin-about h2{margin-top:28px}.vin-about p{margin-top:12px}
